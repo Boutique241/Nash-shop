@@ -50,9 +50,9 @@ footer{padding:20px;color:#888;font-size:13px}
 <p style="font-size:13px;color:#888;margin:5px 0 0">2 masques = 12.000 FCFA | 3 masques = 18.000 FCFA</p>
 </div>
 
-<a class="btn" id="orderBtn" href="https://wa.me/24165984601?text=Bonjour%20Nash%20Shop%20je%20veux%20commander%201%20x%20MOIKA%20%C3%A0%206.000%20FCFA">💬 Commander sur WhatsApp</a>
-<a class="btn btn2" href="tel:+24165984601">📞 Appeler : 065984601</a>
-<div class="wa">Nash Shop - WhatsApp : 065984601 | Paiement : airtel money/ Espèces à la livraison</div>
+<a class="btn" id="orderBtn" href="https://wa.me/24174005314?text=Bonjour%20Nash%20Shop%20je%20veux%20commander%201%20x%20MOIKA%20%C3%A0%206.000%20FCFA">💬 Commander sur WhatsApp</a>
+<a class="btn btn2" href="tel:+24174005314">📞 Appeler : 074005314</a>
+<div class="wa">Nash Shop - WhatsApp : 074005314 | Paiement : airtel money/ Espèces à la livraison</div>
 </div>
 
 <div class="benefits">
@@ -96,11 +96,11 @@ footer{padding:20px;color:#888;font-size:13px}
 <img src="preuve2.jpg" style="width:100%;border-radius:15px">
 <p><b>Before / After - Client satisfait</b><br>Texture de peau lissée, éclat retrouvé.</p>
 </div>
-<a class="btn" href="https://wa.me/24165984601?text=Bonjour%20j'ai%20vu%20les%20preuves%20sur%20Nash%20Shop%2C%20je%20veux%20commander%20le%20MOIKA%20%C3%A0%206.000%20FCFA">Je veux le même résultat - 6.000 FCFA 💬</a>
+<a class="btn" href="https://wa.me/24174005314?text=Bonjour%20j'ai%20vu%20les%20preuves%20sur%20Nash%20Shop%2C%20je%20veux%20commander%20le%20MOIKA%20%C3%A0%206.000%20FCFA">Je veux le même résultat - 6.000 FCFA 💬</a>
 <p style="font-size:12px;color:#888">Résultats variables selon les peaux. Faire un test sur le bras avant la 1ère utilisation.</p>
 </div>
 
-<footer>© 2026 Nash Shop - Libreville - WhatsApp 065984601</footer>
+<footer>© 2026 Nash Shop - Libreville - WhatsApp 074005314</footer>
 
 <script>
 var qty = 1;
@@ -113,7 +113,7 @@ function changeQty(n){
   var total = qty * prix;
   document.getElementById('total').innerText = total.toLocaleString('fr-FR') + ' FCFA';
   var msg = "Bonjour Nash Shop 👋 Je veux commander " + qty + " x MOIKA Collagène Wrapping Mask à " + total.toLocaleString('fr-FR') + " FCFA. C'est encore disponible ?";
-  document.getElementById('orderBtn').href = "https://wa.me/24165984601?text=" + encodeURIComponent(msg);
+  document.getElementById('orderBtn').href = "https://wa.me/24174005314?text=" + encodeURIComponent(msg);
 }
 function addProduct(){
   var name=document.getElementById('pName').value;
@@ -123,7 +123,7 @@ function addProduct(){
   if(!name||!price){alert('Mets le nom et le prix');return;}
   var div=document.createElement('div');
   div.className='card';
-  div.innerHTML='<h3>'+name+'</h3>'+(img?'<img src="'+img+'" style="width:100%;border-radius:15px">':'')+'<p>'+desc+'</p><div class="price">'+price+' FCFA</div><a class="btn" href="https://wa.me/24165984601?text=Je%20veux%20commander%20'+encodeURIComponent(name)+'">Commander</a><button class="del-btn" onclick="this.parentElement.remove()">Supprimer</button>';
+  div.innerHTML='<h3>'+name+'</h3>'+(img?'<img src="'+img+'" style="width:100%;border-radius:15px">':'')+'<p>'+desc+'</p><div class="price">'+price+' FCFA</div><a class="btn" href="https://wa.me/24174005314?text=Je%20veux%20commander%20'+encodeURIComponent(name)+'">Commander</a><button class="del-btn" onclick="this.parentElement.remove()">Supprimer</button>';
   document.getElementById('products').appendChild(div);
   document.getElementById('formBox').style.display='none';
   alert('Produit ajouté !');
